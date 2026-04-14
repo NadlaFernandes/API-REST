@@ -1,0 +1,21 @@
+# Dependências (Nunca envie as pastas de módulos!)
+node_modules/
+dist/
+build/
+
+# Variáveis de Ambiente (Segurança!)
+.env
+.env.local
+
+# Docker
+.docker/
+*.log
+
+# IDEs e Sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
